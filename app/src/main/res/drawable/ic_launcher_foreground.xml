@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer medical light teal backdrop circle for launcher depth -->
+    <path
+        android:fillColor="#E0F2F1"
+        android:pathData="M54,54m-42,0a42,42 0,1 1,84 0a42,42 0,1 1,-84 0" />
+
+    <!-- Medical Shield in pine teal -->
+    <path
+        android:fillColor="#005F56"
+        android:pathData="M54,24C65,24 76,22 80,26C80,48 76,70 54,84C32,70 28,48 28,26C32,22 43,24 54,24Z" />
+
+    <!-- Medical Cross inside the shield in white -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,38h8v12h12v8H58v12h-8V58H38v-8h12Z" />
+        
+</vector>
